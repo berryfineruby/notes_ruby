@@ -24,9 +24,9 @@ by Launch School](https://launchschool.com/books/ruby)
 ## strings
 
 # Exercise 
-theodinproject - [launch school](https://launchschool.com/books/ruby/read/basics)
+### theodinproject - [launch school](https://launchschool.com/books/ruby/read/basics) - basic data types 
 
-### ex_03
+#### ex_03
 
 ```
 movies = {:"Jaws" => "1975", 
@@ -43,7 +43,7 @@ puts moives [:"An American Werewolf in London"]
 
 ```
 
-### ex_04
+#### ex_04
 ```
 a = [1975, 2004, 2013, 2001, 1981]
 puts a 
@@ -59,7 +59,7 @@ berryfine code
  puts dates[4]
  ```
 
-### ex_05 
+#### ex_05 
 
 ```
 numbers = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -87,13 +87,61 @@ puts 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1
 
 ```
 
-### ex_06
+#### ex_06
 
 ```
 puts 3 * 3
 puts 5 * 5 
 puts 8 * 8 
 ```
+
+### LaunchSchool - variables 
+
+#### ex_01 
+
+```
+puts "what is your name?"
+name = gets.chomp
+puts "hello, " + name + " how are you?" 
+```
+
+#### ex_02
+```
+puts "How old are you?"
+age = gets.to_i
+
+puts "in 10 years you will be:"
+puts age += 10
+
+puts "in 20 years you will be:"
+puts age += 10
+
+puts "in 30 years you will be:"
+puts age += 10
+
+puts "in 40 years you will be:"
+puts age += 10
+```
+
+alt 
+```
+puts "How old are you?"
+age = gets.to_i
+
+puts "in 10 years you will be:"
+puts age + 10
+
+puts "in 20 years you will be:"
+puts age + 20
+
+puts "in 30 years you will be:"
+puts age + 30
+
+puts "in 40 years you will be:"
+puts age + 40
+
+```
+
 
 
 # Exercise 
