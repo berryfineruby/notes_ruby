@@ -139,8 +139,19 @@ puts age + 30
 
 puts "in 40 years you will be:"
 puts age + 40
-
 ```
+
+#### ex_03
+```
+puts "what is your name?"
+name = gets.chomp
+puts "hello, " + name + " how are you?" 
+
+10.times do
+  puts name 
+end
+```
+if you use "print name" instead of "puts name" there will be no line break and then you'd have to use "print \n" 
 
 
 
