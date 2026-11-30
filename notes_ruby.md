@@ -153,7 +153,44 @@ end
 ```
 if you use "print name" instead of "puts name" there will be no line break and then you'd have to use "print \n" 
 
+#### ex_04
+```
+puts "What is your first name?"
+first_name = gets.chomp
+puts "What is your last name?"
+last_name = gets.chomp
 
+puts first_name + " " + last_name
+```
+alt 
+```
+puts "What is your first name?"
+first_name = gets.chomp
+puts "Thank you! What is your last name?"
+last_name = gets.chomp
+
+puts "Full name: " + first_name + " " + last_name
+```
+
+#### ex_05
+```
+x = 0 
+3.times do 
+x += 1 
+end 
+puts x 
+```
+
+```
+y = 0 
+3.times do 
+  y += 1
+  x = y 
+end 
+puts x 
+```
+
+the second one would throw an error as x was created within the scope of `do/end` block
 
 # Exercise 
 
